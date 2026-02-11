@@ -1,0 +1,7 @@
+C:\Users\Nisha\source\repos\Itemmanagementsystem\bin\Debug\Itemmanagementsystem.exe.config
+C:\Users\Nisha\source\repos\Itemmanagementsystem\bin\Debug\Itemmanagementsystem.exe
+C:\Users\Nisha\source\repos\Itemmanagementsystem\bin\Debug\Itemmanagementsystem.pdb
+C:\Users\Nisha\source\repos\Itemmanagementsystem\obj\Debug\Itemmanagementsystem.csproj.AssemblyReference.cache
+C:\Users\Nisha\source\repos\Itemmanagementsystem\obj\Debug\Itemmanagementsystem.csproj.CoreCompileInputs.cache
+C:\Users\Nisha\source\repos\Itemmanagementsystem\obj\Debug\Itemmanagementsystem.exe
+C:\Users\Nisha\source\repos\Itemmanagementsystem\obj\Debug\Itemmanagementsystem.pdb
